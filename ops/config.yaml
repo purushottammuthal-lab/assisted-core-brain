@@ -1,0 +1,22 @@
+owner:
+  name: Purushottam
+  github: purushottammuthal-lab
+slack:
+  home_channel: "#assisted-org-core"   # C0CU1QCTF6C; daily sweep, digest, call-check reports
+  intake_channels: ["#assisted-org-core"]
+  intake_trigger: "brain:"             # message prefix (until a Slack bot app is installed)
+  question_trigger: "brain?"           # message prefix for questions
+granola_folders:
+  - name: "Assisted core"              # to be created; workspace-visible
+  - name: "Founder's calls"            # fol_cyoixyd2vjj1jt
+  - name: "OB Team Daily-catchup"      # fol_ltyj3oj6a36xra; private -> make workspace-visible
+schedules_ist:
+  inbox: "hourly"
+  daily_sweep_and_digest: "09:00"
+  call_notes_check: "19:00"
+  pr_upkeep: "every 6h"
+metabase:
+  mode: read_only_saved_questions
+  pulls_per_day: 1
+  cards: []                            # fill: saved-question ids for Revenue ARR, Enterprise ARR, Enterprise NRR, Sales funnel, OB, 0-10K bucket health
+targets_source: "ShopDeck AOP workings v7 (MIS net revenue basis)"
